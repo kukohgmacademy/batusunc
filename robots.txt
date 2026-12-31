@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://batusunrisecamp.com/sitemap.xml
